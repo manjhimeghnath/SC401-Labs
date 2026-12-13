@@ -1,0 +1,916 @@
+# 🔷 Evangelist Lab E2: Microsoft Purview Live Demo
+
+> ## 🎤 Delivering a 30-Minute Executive & Technical Demonstration of Microsoft Purview Data Security, Compliance, and Insider Risk Capabilities
+
+---
+
+# 🎯 Lab Objective
+
+This Evangelist-level lab is designed to transform a Microsoft Purview practitioner into a confident:
+
+✅ Customer-Facing Consultant
+
+✅ Presales Solution Architect
+
+✅ Technical Evangelist
+
+✅ Conference Speaker
+
+✅ Workshop Presenter
+
+✅ Security Advisor
+
+✅ Compliance Specialist
+
+By the end of this lab, you will be able to conduct a professional **30-minute Microsoft Purview Live Demo** covering:
+
+- Data Discovery & Classification
+- Sensitivity Labels
+- Data Loss Prevention (DLP)
+- Insider Risk Management
+
+while demonstrating business outcomes, security value, compliance benefits, and technical capabilities.
+
+---
+
+# 🎙️ Executive Summary
+
+Many Microsoft Purview professionals can configure policies and complete labs. However, far fewer can successfully demonstrate Microsoft Purview to:
+
+- CISOs
+- Compliance Officers
+- Security Teams
+- Business Executives
+- Customers
+- Partners
+- Conference Attendees
+
+The ability to communicate technical capabilities in business language is what separates an administrator from a consultant and a consultant from an evangelist.
+
+This lab introduces a structured 30-minute Microsoft Purview demonstration framework that can be used for:
+
+✅ Customer Workshops
+
+✅ Proof of Concepts (POCs)
+
+✅ Presales Demonstrations
+
+✅ Internal Awareness Programs
+
+✅ Security Conferences
+
+✅ Technology Meetups
+
+✅ Microsoft Community Events
+
+✅ Executive Briefings
+
+The audience will see how Microsoft Purview protects sensitive information from discovery through classification, protection, monitoring, and insider risk detection.
+
+---
+
+# 🏢 Business Scenario
+
+Contoso Financial Services is evaluating Microsoft Purview as part of its:
+
+- Data Protection Strategy
+- Insider Risk Program
+- Microsoft 365 Security Roadmap
+- Microsoft Copilot Readiness Initiative
+
+The customer has requested a live demonstration covering:
+
+| Topic | Requirement |
+|---------|-------------|
+| Data Discovery | Show Sensitive Data Identification |
+| Classification | Show Sensitive Information Detection |
+| Labeling | Show Protection Controls |
+| DLP | Show Data Loss Prevention |
+| Insider Risk | Show Risk Detection Capabilities |
+
+Your role is to deliver an impactful 30-minute executive-friendly demonstration.
+
+---
+
+# 🎯 Target Audience
+
+## Executive Audience
+
+- CIO
+- CISO
+- Compliance Director
+- Risk Officer
+
+---
+
+## Technical Audience
+
+- Security Architect
+- SOC Team
+- Microsoft 365 Administrator
+- Compliance Manager
+- Data Protection Team
+
+---
+
+## Outcome Expected
+
+Audience should understand:
+
+✅ Why Purview Matters
+
+✅ What Risks It Solves
+
+✅ How It Works
+
+✅ How AI Governance Benefits
+
+✅ Why Organizations Need It
+
+---
+
+# 🏗️ Demo Architecture Overview
+
+```mermaid
+%%{init: {'theme':'dark'}}%%
+flowchart LR
+
+A[Data Discovery]
+
+--> B[Classification]
+
+--> C[Sensitivity Labels]
+
+--> D[DLP Protection]
+
+--> E[Activity Monitoring]
+
+--> F[Insider Risk Detection]
+
+--> G[Investigation]
+
+--> H[Executive Reporting]
+```
+
+---
+
+# 🎤 Live Demo Agenda (30 Minutes)
+
+## Section 1: Introduction (5 Minutes)
+
+## Section 2: Data Classification (5 Minutes)
+
+## Section 3: Sensitivity Labels (5 Minutes)
+
+## Section 4: Data Loss Prevention (7 Minutes)
+
+## Section 5: Insider Risk Management (5 Minutes)
+
+## Section 6: Summary & Business Value (3 Minutes)
+
+---
+
+# 🎬 Demo Preparation
+
+## Recommended Lab Environment
+
+### Microsoft 365 E5 Tenant
+
+✅ Microsoft Purview
+
+✅ Exchange Online
+
+✅ SharePoint Online
+
+✅ OneDrive
+
+✅ Teams
+
+✅ Insider Risk Management
+
+✅ DLP
+
+✅ Activity Explorer
+
+---
+
+## Test Files
+
+Create:
+
+```text
+CustomerPII.xlsx
+
+EmployeeData.xlsx
+
+FinancialReport.xlsx
+
+ExecutiveStrategy.docx
+
+MedicalRecords.docx
+
+PayrollData.csv
+```
+
+---
+
+# 🛠️ Demo Step 1: Introduction & Storytelling
+
+# 🎯 Objective
+
+Explain business challenges.
+
+---
+
+## Presenter Narrative
+
+"Organizations today face three major challenges:
+
+1. Sensitive data is everywhere.
+2. Users often unknowingly expose information.
+3. AI tools such as Copilot increase the importance of proper governance.
+
+Microsoft Purview provides a unified platform to discover, classify, protect, monitor, and investigate data throughout its lifecycle."
+
+---
+
+## Key Message
+
+✅ Data is the new security perimeter.
+
+---
+
+# 📸 Screenshot Placeholder
+
+```text
+Screenshot-01-PurviewOverview.png
+```
+
+---
+
+# 🛠️ Demo Step 2: Sensitive Data Discovery & Classification
+
+# 🎯 Objective
+
+Demonstrate how Purview discovers sensitive information.
+
+---
+
+Navigate:
+
+```text
+Microsoft Purview
+
+Content Explorer
+```
+
+---
+
+Review:
+
+✅ Credit Card Data
+
+✅ Personal Information
+
+✅ Financial Data
+
+✅ Healthcare Information
+
+---
+
+Explain:
+
+```text
+Purview automatically identifies
+sensitive information across M365.
+```
+
+---
+
+## Executive Talking Point
+
+"Before we can protect data, we must first know where it exists."
+
+---
+
+# 📸 Screenshot Placeholder
+
+```text
+Screenshot-02-ContentExplorer.png
+```
+
+---
+
+# 🛠️ Demo Step 3: Sensitivity Labels
+
+# 🎯 Objective
+
+Demonstrate information protection.
+
+---
+
+Open:
+
+```text
+ExecutiveStrategy.docx
+```
+
+---
+
+Apply:
+
+```text
+Highly Confidential
+```
+
+---
+
+Show:
+
+✅ Visual Marking
+
+✅ Encryption
+
+✅ Protection
+
+✅ Classification
+
+---
+
+Explain:
+
+```text
+Labels follow the data,
+not the location.
+```
+
+---
+
+## Business Value
+
+✅ Data-Centric Security
+
+✅ Information Governance
+
+✅ Compliance Alignment
+
+---
+
+# 📸 Screenshot Placeholder
+
+```text
+Screenshot-03-SensitivityLabelDemo.png
+```
+
+---
+
+# 🛠️ Demo Step 4: Data Loss Prevention (DLP)
+
+# 🎯 Objective
+
+Show real-time protection.
+
+---
+
+Create Test File:
+
+```text
+CustomerPII.xlsx
+```
+
+---
+
+Include:
+
+```text
+Credit Card Numbers
+
+Customer Information
+```
+
+---
+
+Trigger:
+
+```text
+Upload to cloud
+or
+Share externally
+```
+
+---
+
+Demonstrate:
+
+✅ Policy Detection
+
+✅ User Notification
+
+✅ Policy Enforcement
+
+✅ Block Action
+
+---
+
+## Explanation
+
+"Purview prevents accidental
+or intentional exposure of sensitive data."
+
+---
+
+# 📸 Screenshot Placeholder
+
+```text
+Screenshot-04-DLPViolation.png
+```
+
+---
+
+# 🛠️ Demo Step 5: Activity Explorer
+
+# 🎯 Objective
+
+Show investigation capabilities.
+
+---
+
+Navigate:
+
+```text
+Activity Explorer
+```
+
+---
+
+Review:
+
+✅ User Activity
+
+✅ DLP Matches
+
+✅ Label Activity
+
+✅ File Interactions
+
+---
+
+Explain:
+
+```text
+Compliance teams gain full
+visibility into data usage.
+```
+
+---
+
+# 📸 Screenshot Placeholder
+
+```text
+Screenshot-05-ActivityExplorer.png
+```
+
+---
+
+# 🛠️ Demo Step 6: Insider Risk Management
+
+# 🎯 Objective
+
+Demonstrate insider threat visibility.
+
+---
+
+Navigate:
+
+```text
+Insider Risk Management
+```
+
+---
+
+Review:
+
+✅ Alerts
+
+✅ Risk Indicators
+
+✅ User Timeline
+
+✅ Risk Activities
+
+---
+
+Scenario:
+
+```text
+User downloads sensitive files
+
+Copies to USB
+
+Attempts cloud upload
+```
+
+---
+
+Show:
+
+✅ Risk Alert
+
+✅ Timeline
+
+✅ Investigation
+
+---
+
+## Executive Message
+
+"We move beyond protecting data and begin protecting the business from risky behaviors."
+
+---
+
+# 📸 Screenshot Placeholder
+
+```text
+Screenshot-06-InsiderRisk.png
+```
+
+---
+
+# 🛠️ Demo Step 7: Business Outcome Mapping
+
+# 🎯 Objective
+
+Translate technical features into business value.
+
+---
+
+| Capability | Business Outcome |
+|-------------|----------------|
+| Classification | Data Visibility |
+| Labels | Information Protection |
+| DLP | Data Loss Prevention |
+| Activity Explorer | Investigation |
+| Insider Risk | Risk Reduction |
+| Audit | Compliance Evidence |
+| DSPM for AI | Copilot Readiness |
+
+---
+
+# 📸 Screenshot Placeholder
+
+```text
+Screenshot-07-BusinessOutcomes.png
+```
+
+---
+
+# 🎙️ Executive Closing Statement
+
+> "Microsoft Purview helps organizations discover, classify, protect, monitor, investigate, and govern their data from creation through disposal while enabling secure AI adoption through Microsoft Copilot."
+
+---
+
+# 📸 Screenshot Placeholder
+
+```text
+Screenshot-08-ExecutiveSummary.png
+```
+
+---
+
+# ⚙️ Demo Automation Section (PowerShell)
+
+## Connect Compliance PowerShell
+
+```powershell
+Connect-IPPSSession
+```
+
+---
+
+## Review Sensitivity Labels
+
+```powershell
+Get-Label
+```
+
+---
+
+## Review Label Policies
+
+```powershell
+Get-LabelPolicy
+```
+
+---
+
+## Review DLP Policies
+
+```powershell
+Get-DlpCompliancePolicy
+```
+
+---
+
+## Review DLP Rules
+
+```powershell
+Get-DlpComplianceRule
+```
+
+---
+
+## Review Retention Labels
+
+```powershell
+Get-ComplianceTag
+```
+
+---
+
+## Review Retention Policies
+
+```powershell
+Get-RetentionCompliancePolicy
+```
+
+---
+
+## Verify Audit Logging
+
+```powershell
+Get-AdminAuditLogConfig
+```
+
+---
+
+## Search DLP Activities
+
+```powershell
+Search-UnifiedAuditLog `
+-Operations DLPRuleMatch `
+-StartDate (Get-Date).AddDays(-7) `
+-EndDate (Get-Date)
+```
+
+---
+
+## Export Demo Evidence
+
+```powershell
+Get-Label |
+Export-Csv .\PurviewDemoLabels.csv `
+-NoTypeInformation
+```
+
+---
+
+# 📊 Live Demo Story Flow
+
+```mermaid
+%%{init: {'theme':'dark'}}%%
+flowchart LR
+
+Problem
+
+--> Discovery
+
+--> Classification
+
+--> Protection
+
+--> Prevention
+
+--> Monitoring
+
+--> Investigation
+
+--> BusinessValue
+```
+
+---
+
+# 📈 Evangelist Presentation Framework
+
+```mermaid
+%%{init: {'theme':'dark'}}%%
+flowchart TD
+
+BusinessChallenge
+
+--> WhyPurview
+
+--> LiveDemo
+
+--> Outcome
+
+--> ROI
+
+--> Governance
+
+--> SecureAI
+```
+
+---
+
+# 💰 Cost Optimization Tips
+
+## ✅ Use Microsoft 365 Developer Tenant
+
+Ideal for recurring demonstrations.
+
+---
+
+## ✅ Reuse Existing Lab Files
+
+Avoid building content repeatedly.
+
+---
+
+## ✅ Build One Demo Environment
+
+Reuse for workshops and POCs.
+
+---
+
+## ✅ Use Sample Data
+
+Avoid production information.
+
+---
+
+## ✅ Automate Environment Verification
+
+Run PowerShell validations before every session.
+
+---
+
+# 🎤 Public Speaking Best Practices
+
+## Start With Business Problems
+
+Customers buy outcomes, not features.
+
+---
+
+## Tell a Story
+
+Connect all features through one investigation journey.
+
+---
+
+## Avoid Portal Navigation Overload
+
+Focus on outcomes.
+
+---
+
+## Demonstrate Real Use Cases
+
+Use customer-relevant scenarios.
+
+---
+
+## End With Business Value
+
+Always connect security controls to risk reduction.
+
+---
+
+# 🧠 Consultant Talking Points
+
+### Why Purview?
+
+```text
+Data is growing faster than
+organizations can govern it.
+```
+
+### Why Classification?
+
+```text
+You cannot protect what
+you cannot identify.
+```
+
+### Why DLP?
+
+```text
+Most data breaches begin
+with simple data exposure.
+```
+
+### Why Insider Risk?
+
+```text
+Not all threats originate
+outside the organization.
+```
+
+### Why Copilot Governance?
+
+```text
+AI amplifies existing permissions.
+Governance becomes critical.
+```
+
+---
+
+# ✅ Demo Readiness Checklist
+
+| Item | Status |
+|--------|----------|
+| Demo Tenant Ready | ✅ |
+| Test Files Available | ✅ |
+| Labels Configured | ✅ |
+| DLP Policies Active | ✅ |
+| Insider Risk Enabled | ✅ |
+| Activity Explorer Populated | ✅ |
+| Audit Logging Enabled | ✅ |
+| Demo Narrative Rehearsed | ✅ |
+
+---
+
+# 🎯 Knowledge Check
+
+1. How do you explain Microsoft Purview to a CIO in one minute?
+2. Why should classification always be demonstrated before DLP?
+3. How do Sensitivity Labels support Zero Trust?
+4. What is the best DLP use case for live demonstrations?
+5. Why is Activity Explorer valuable for investigations?
+6. How does Insider Risk complement DLP?
+7. What executive business outcomes should every Purview demo emphasize?
+
+---
+
+# 📚 Further Learning Resources
+
+## Microsoft Purview Documentation
+
+```text
+https://learn.microsoft.com/purview/
+```
+
+## Microsoft Information Protection
+
+```text
+https://learn.microsoft.com/purview/information-protection
+```
+
+## Data Loss Prevention
+
+```text
+https://learn.microsoft.com/purview/dlp-learn-about-dlp
+```
+
+## Insider Risk Management
+
+```text
+https://learn.microsoft.com/purview/insider-risk-management
+```
+
+## Activity Explorer
+
+```text
+https://learn.microsoft.com/purview/data-classification-activity-explorer
+```
+
+## Microsoft Copilot Security
+
+```text
+https://learn.microsoft.com/microsoft-365-copilot/microsoft-365-copilot-privacy
+```
+
+---
+
+# 🏁 Lab Completion
+
+✅ Sensitive Data Discovery Demonstrated
+
+✅ Classification Demonstrated
+
+✅ Sensitivity Labels Demonstrated
+
+✅ DLP Demonstrated
+
+✅ Activity Explorer Demonstrated
+
+✅ Insider Risk Demonstrated
+
+✅ Business Value Mapping Completed
+
+✅ 30-Minute Executive Demo Framework Built
+
+✅ Public Speaker & Consultant-Level Knowledge Achieved
+
+---
+
+# 🎓 Take Away from the Lab
+
+A successful Microsoft Purview evangelist does more than demonstrate portal features. They connect **business risks, regulatory obligations, AI governance requirements, and security outcomes** into a compelling story that resonates with executives and technical audiences alike.
+
+The winning Purview demo journey is:
+
+**Discover → Classify → Protect → Prevent → Monitor → Investigate → Govern → Enable AI Securely**
+
+Mastering this flow enables you to confidently conduct customer workshops, executive briefings, conference sessions, technology meetups, presales engagements, and Microsoft community presentations while positioning yourself as a trusted Microsoft Security and Compliance advisor.
